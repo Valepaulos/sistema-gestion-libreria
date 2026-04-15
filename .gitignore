@@ -1,0 +1,4 @@
+Código/build/
+Código/dist/
+*.class
+*.ser
